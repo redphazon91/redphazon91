@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👨‍💻 Red Phazon
 
-<!--
-**redphazon91/redphazon91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Hollow Cybersecurity Specialist ~ Orange Team 🍊**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔐 Sobre
+
+Profissional de cybersecurity com perfil **flexível**, adaptável a diferentes contextos e ambientes técnicos.
+
+Atuou em **diversos segmentos**, colaborando com equipes distintas e participando de múltiplos projetos, sempre com foco em dar o melhor.
+
+---
+
+## 🧩 Experiência
+- 🤝 Participação em projetos com diferentes pessoas e áreas
+- 🌐 Atuação em ambientes variados e multidisciplinares
+- 💪 Ênfase em **trabalho duro** e comprometimento
+
+---
+
+## 🧭 Valores
+- 💼 Trabalho  
+- 👨‍👩‍👧‍👦 Família  
+- ✨ Felicidade
